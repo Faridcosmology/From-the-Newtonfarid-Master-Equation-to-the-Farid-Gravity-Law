@@ -1,5 +1,6 @@
 From the Newtonfarid Master Equation to the Farid Gravity Law:Macroscopic Field Formulation and Microscopic
 Quantum Lattice Foundations
+
 NFME ↔FGL synthesis — verified edition
 Prof. Dr. Md. Faridul Islam Chowdhury, MBBS, DA, MS (Neurosurgery)
 Founder & Director, Tanfarid Vision Research Institute (TVRI), Bogura, Bangladesh
