@@ -1,0 +1,1 @@
+# From-the-Newtonfarid-Master-Equation-to-the-Farid-Gravity-Law
